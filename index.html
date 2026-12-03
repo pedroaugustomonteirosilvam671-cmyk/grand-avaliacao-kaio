@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QUALITY IQ | Sistema de Inspeção e Controle da Qualidade</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- CABEÇALHO -->
+    <header class="topbar">
+        <a href="#" class="brand" data-view="login">
+            <span class="brand-mark">◆</span>
+            <span>QUALITY <strong>IQ</strong></span>
+        </a>
+
+        <nav id="topNav">
+            <a href="#login" class="nav-link active" data-view="login">Login</a>
+            <a href="#inspetor" class="nav-link" data-view="inspetor">Inspetor</a>
+            <a href="#defeitos" class="nav-link" data-view="defeitos">Registro de Defeitos</a>
+            <a href="#dashboard" class="nav-link" data-view="dashboard">Dashboard Administrativo</a>
+        </nav>
+
+        <div class="topbar-status">
+            <span class="env-badge"><i class="status-dot"></i>Ambiente demonstrativo</span>
+            <span class="nav-button">TABLET-DEMO</span>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- =========================================================
+             TELA 1: LOGIN
+        ========================================================== -->
+        <section id="view-login" class="view-section active">
+            <div class="login-stage">
+                <div class="visual-card login-card">
+                    <div class="visual-topline">
+                        <span>QUALITY IQ / LOGIN</span>
+                        <span class="live"><i></i>SISTEMA ATIVO</span>
+                    </div>
+
+                    <div class="visual-center">
+                        <div class="large-mark">◆</div>
+                        <div class="visual-name">Quality <b>IQ</b></div>
+                        <p>SISTEMA DE INSPEÇÃO E CONTROLE DA QUALIDADE</p>
+                    </div>
+
+                    <form id="formLogin" class="login-form">
+                        <div class="form-field">
+                            <label for="loginUser">Usuário</label>
+                            <input type="text" id="loginUser" value="inspetor.demo" required>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="loginPass">Senha</label>
+                            <input type="password" id="loginPass" value="••••••••" required>
+                        </div>
+
+                        <button type="submit" class="button full-btn">
+                            <span>Entrar no sistema</span>
+                            <span>→</span>
+                        </button>
+                    </form>
+
+                    <div class="team-note login-note">
+                        <span class="note-icon">◆</span>
+                        <div>
+                            <strong>Acesso demonstrativo</strong>
+                            <span>Campos preenchidos, toque em Entrar no sistema.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             TELA 2: ÁREA DO INSPETOR
+        ========================================================== -->
+        <section id="view-inspetor" class="view-section">
+            <div class="page-top">
+                <div>
+                    <div class="section-kicker"><i class="status-dot"></i>QUALITY IQ / INSPETOR</div>
+                    <h2>Área do Inspetor</h2>
+                    <p class="section-subtitle">Identifique o veículo e inicie uma inspeção de qualidade.</p>
+                </div>
+                <span class="details-code">POSTO ATIVO • TURNO 1</span>
+            </div>
+
+            <div class="info-grid">
+                <!-- Card Esquerdo: Identificação do Veículo -->
+                <div class="info-card">
+                    <div class="panel-intro">
+                        <div class="panel-number">01</div>
+                        <div>
+                            <h3>Identificação do veículo</h3>
+                            <p>Confirme os dados de rastreabilidade na linha</p>
+                        </div>
+                    </div>
+
+                    <form id="formInspetor" class="form-stack">
+                        <div class="form-field">
+                            <label for="inputVin">VIN / Número do chassi</label>
+                            <input type="text" id="inputVin" value="98012345DEM00001" required>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="selectModelo">Modelo do veículo</label>
+                            <select id="selectModelo" required>
+                                <option value="Fastback" selected>Fastback</option>
+                                <option value="Pulse">Pulse</option>
+                                <option value="Toro">Toro</option>
+                                <option value="Compass">Compass</option>
+                                <option value="Renegade">Renegade</option>
+                            </select>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-field">
+                                <label for="selectPosto">Posto de inspeção</label>
+                                <select id="selectPosto" required>
+                                    <option value="P14" selected>P14</option>
+                                    <option value="P15">P15</option>
+                                    <option value="F22">F22</option>
+                                </select>
+                            </div>
+
+                            <div class="form-field">
+                                <label for="selectTurno">Turno</label>
+                                <select id="selectTurno" required>
+                                    <option value="Turno 1" selected>Turno 1</option>
+                                    <option value="Turno 2">Turno 2</option>
+                                    <option value="Turno 3">Turno 3</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="button full-btn">
+                            <span>Iniciar inspeção</span>
+                            <span>→</span>
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Card Direito: Instruções de Inspeção -->
+                <div class="info-card">
+                    <div class="panel-intro">
+                        <div class="panel-number">02</div>
+                        <div>
+                            <h3>Instruções de inspeção</h3>
+                            <p>Procedimento padrão do posto de qualidade</p>
+                        </div>
+                    </div>
+
+                    <div class="step-cards">
+                        <div class="member compact-step">
+                            <div class="avatar">01</div>
+                            <div>
+                                <strong>Confirme o VIN do veículo</strong>
+                                <span>Valide o número do chassi antes de iniciar a inspeção.</span>
+                            </div>
+                        </div>
+
+                        <div class="member compact-step">
+                            <div class="avatar">02</div>
+                            <div>
+                                <strong>Examine áreas e componentes</strong>
+                                <span>Verifique portas, painel, bancos e acabamento externo.</span>
+                            </div>
+                        </div>
+
+                        <div class="member compact-step">
+                            <div class="avatar">03</div>
+                            <div>
+                                <strong>Registre qualquer anomalia</strong>
+                                <span>Se encontrar um defeito, classifique a área e severidade.</span>
+                            </div>
+                        </div>
+
+                        <div class="member compact-step">
+                            <div class="avatar">04</div>
+                            <div>
+                                <strong>Revise e confirme o registro</strong>
+                                <span>Confira os itens da sessão antes de liberar o veículo.</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="team-note" id="resumoVeiculoInspetor">
+                        <span class="note-icon">◆</span>
+                        <div>
+                            <strong>Veículo selecionado: Fastback</strong>
+                            <span>VIN 98012345DEM00001 • Posto P14 • Turno 1</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             TELA 3: REGISTRO DE DEFEITOS
+        ========================================================== -->
+        <section id="view-defeitos" class="view-section">
+            <div class="page-top">
+                <div>
+                    <div class="section-kicker"><i class="status-dot"></i>QUALITY IQ / REGISTRO DE DEFEITOS</div>
+                    <h2>Registro de Defeitos</h2>
+                    <p class="section-subtitle">Selecione a área e classifique a ocorrência observada.</p>
+                </div>
+                <span class="details-code" id="badgeVeiculoDefeito">FASTBACK • VIN 98012345DEM00001 • P14</span>
+            </div>
+
+            <div class="defeitos-grid">
+                <!-- Coluna Esquerda: Seleção e Formulário -->
+                <div class="details-section no-margin">
+                    <form id="formDefeito">
+                        <!-- 1. Componente / Área -->
+                        <div class="group-block">
+                            <div class="group-header">
+                                <span class="section-kicker">1. COMPONENTE / ÁREA</span>
+                            </div>
+                            <div class="tabs option-tabs" id="gridComponente">
+                                <button type="button" class="tab-button active" data-val="Porta dianteira esquerda"><span>◆</span>Porta dianteira esquerda</button>
+                                <button type="button" class="tab-button" data-val="Porta traseira esquerda"><span>◆</span>Porta traseira esquerda</button>
+                                <button type="button" class="tab-button" data-val="Porta dianteira direita"><span>◆</span>Porta dianteira direita</button>
+                                <button type="button" class="tab-button" data-val="Porta traseira direita"><span>◆</span>Porta traseira direita</button>
+                                <button type="button" class="tab-button" data-val="Painel"><span>◆</span>Painel</button>
+                                <button type="button" class="tab-button" data-val="Banco"><span>◆</span>Banco</button>
+                            </div>
+                        </div>
+
+                        <!-- 2. Tipo de Defeito -->
+                        <div class="group-block">
+                            <div class="group-header">
+                                <span class="section-kicker">2. TIPO DE DEFEITO</span>
+                            </div>
+                            <div class="tabs option-tabs" id="gridTipoDefeito">
+                                <button type="button" class="tab-button active" data-val="Risco / Arranhão"><span>◆</span>Risco / Arranhão</button>
+                                <button type="button" class="tab-button" data-val="Amassado"><span>◆</span>Amassado</button>
+                                <button type="button" class="tab-button" data-val="Desalinhamento"><span>◆</span>Desalinhamento</button>
+                                <button type="button" class="tab-button" data-val="Peça solta"><span>◆</span>Peça solta</button>
+                                <button type="button" class="tab-button" data-val="Peça ausente"><span>◆</span>Peça ausente</button>
+                                <button type="button" class="tab-button" data-val="Ruído"><span>◆</span>Ruído</button>
+                            </div>
+                        </div>
+
+                        <!-- 3. Evidências e Observações -->
+                        <div class="group-block">
+                            <div class="group-header">
+                                <span class="section-kicker">3. EVIDÊNCIAS E OBSERVAÇÕES</span>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-field">
+                                    <label for="selectSeveridade">Severidade</label>
+                                    <select id="selectSeveridade">
+                                        <option value="Baixa">Baixa</option>
+                                        <option value="Média" selected>Média</option>
+                                        <option value="Alta">Alta</option>
+                                    </select>
+                                </div>
+
+                                <div class="form-field">
+                                    <label for="inputResponsavel">Responsável pela inspeção</label>
+                                    <input type="text" id="inputResponsavel" value="Inspetor Demo" readonly>
+                                </div>
+                            </div>
+
+                            <div class="form-field">
+                                <label for="txtDescricaoDefeito">Descrição do defeito</label>
+                                <textarea id="txtDescricaoDefeito" rows="3" placeholder="Descreva o defeito observado, sua localização e detalhes" required></textarea>
+                            </div>
+
+                            <div class="team-note">
+                                <span class="note-icon">◆</span>
+                                <div>
+                                    <strong>Evidência fotográfica</strong>
+                                    <span>No sistema real, esta área poderá integrar captura de fotos via câmera do tablet e anexos.</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="tab-footer">
+                            <button type="submit" class="button">Salvar registro</button>
+                            <button type="button" class="control-button" id="btnLimparCampos">Limpar campos</button>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Coluna Direita: Defeitos Registrados nesta Sessão -->
+                <div class="info-card">
+                    <div class="details-heading">
+                        <div>
+                            <span class="section-kicker">SESSÃO ATUAL</span>
+                            <h3>Defeitos registrados nesta sessão</h3>
+                        </div>
+                        <span class="details-code" id="sessaoCount">0 REGISTROS</span>
+                    </div>
+
+                    <div id="listaDefeitosSessao" class="session-list">
+                        <div class="team-note">
+                            <span class="note-icon">◆</span>
+                            <div>
+                                <strong>Nenhum defeito registrado nesta sessão.</strong>
+                                <span>Os registros salvos aparecerão aqui em tempo real.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             TELA 4: DASHBOARD ADMINISTRATIVO
+        ========================================================== -->
+        <section id="view-dashboard" class="view-section">
+            <div class="page-top">
+                <div>
+                    <div class="section-kicker"><i class="status-dot"></i>QUALITY IQ / DASHBOARD ADMINISTRATIVO</div>
+                    <h2>Dashboard Administrativo</h2>
+                    <p class="section-subtitle">Resumo gerencial das inspeções e ocorrências de qualidade.</p>
+                </div>
+                <span class="details-code">AMBIENTE DEMONSTRATIVO</span>
+            </div>
+
+            <!-- Cartão de Indicadores Principais -->
+            <div class="visual-card dash-hero-card">
+                <div class="visual-topline">
+                    <span>INDICADORES CONSOLIDADOS DO TURNO</span>
+                    <span class="live"><i></i>MONITORAMENTO EM TEMPO REAL</span>
+                </div>
+                <div class="visual-stats dash-stats">
+                    <div>
+                        <span class="stat-label">INSPEÇÕES REALIZADAS</span>
+                        <strong id="dashTotalInspecoes">128</strong>
+                        <small>Veículos avaliados na linha</small>
+                    </div>
+                    <div>
+                        <span class="stat-label">DEFEITOS ENCONTRADOS</span>
+                        <strong id="dashTotalDefeitos">24</strong>
+                        <small>Ocorrências classificadas</small>
+                    </div>
+                    <div>
+                        <span class="stat-label">ALERTAS RECORRENTES</span>
+                        <strong>3</strong>
+                        <small>Requer atenção imediata</small>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Gráficos de Barras -->
+            <div class="info-grid">
+                <!-- Defeitos por categoria -->
+                <div class="info-card">
+                    <span class="section-kicker">CLASSIFICAÇÃO</span>
+                    <h2>Defeitos por categoria</h2>
+
+                    <div class="bar-list">
+                        <div class="bar-row">
+                            <div class="bar-top">
+                                <span>Risco / Arranhão</span>
+                                <strong id="valCatRisco">11</strong>
+                            </div>
+                            <div class="tab-progress full-track">
+                                <i id="barCatRisco" style="width: 46%;"></i>
+                            </div>
+                        </div>
+
+                        <div class="bar-row">
+                            <div class="bar-top">
+                                <span>Amassados</span>
+                                <strong id="valCatAmassado">6</strong>
+                            </div>
+                            <div class="tab-progress full-track">
+                                <i id="barCatAmassado" style="width: 25%;"></i>
+                            </div>
+                        </div>
+
+                        <div class="bar-row">
+                            <div class="bar-top">
+                                <span>Desalinhamento</span>
+                                <strong id="valCatDesalinhamento">4</strong>
+                            </div>
+                            <div class="tab-progress full-track">
+                                <i id="barCatDesalinhamento" style="width: 17%;"></i>
+                            </div>
+                        </div>
+
+                        <div class="bar-row">
+                            <div class="bar-top">
+                                <span>Outros</span>
+                                <strong id="valCatOutros">3</strong>
+                            </div>
+                            <div class="tab-progress full-track">
+                                <i id="barCatOutros" style="width: 12%;"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Ocorrências por posto -->
+                <div class="info-card">
+                    <span class="section-kicker">RASTREABILIDADE</span>
+                    <h2>Ocorrências por posto</h2>
+
+                    <div class="bar-list">
+                        <div class="bar-row">
+                            <div class="bar-top">
+                                <span>P14</span>
+                                <strong id="valPostoP14">12</strong>
+                            </div>
+                            <div class="tab-progress full-track">
+                                <i id="barPostoP14" style="width: 50%;"></i>
+                            </div>
+                        </div>
+
+                        <div class="bar-row">
+                            <div class="bar-top">
+                                <span>F22</span>
+                                <strong id="valPostoF22">6</strong>
+                            </div>
+                            <div class="tab-progress full-track">
+                                <i id="barPostoF22" style="width: 25%;"></i>
+                            </div>
+                        </div>
+
+                        <div class="bar-row">
+                            <div class="bar-top">
+                                <span>P15</span>
+                                <strong id="valPostoP15">6</strong>
+                            </div>
+                            <div class="tab-progress full-track">
+                                <i id="barPostoP15" style="width: 25%;"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Últimos Registros e Funcionalidades do Painel -->
+            <div class="info-grid">
+                <div class="info-card">
+                    <span class="section-kicker">HISTÓRICO RECENTE</span>
+                    <h2>Últimos registros</h2>
+                    <div id="dashUltimosRegistros" class="session-list">
+                        <div class="team-note">
+                            <span class="note-icon">◆</span>
+                            <div>
+                                <strong>Nenhum registro novo nesta sessão.</strong>
+                                <span>Registre um defeito na aba Inspetor/Defeitos para atualizar.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="info-card">
+                    <span class="section-kicker">VISÃO GERAL</span>
+                    <h2>Funcionalidades do painel</h2>
+                    <div class="question-grid single-col-cards">
+                        <div class="question-card">
+                            <h4>Indicadores</h4>
+                            <p>Quantidade de inspeções, defeitos e alertas do período consolidados em tempo real.</p>
+                        </div>
+                        <div class="question-card">
+                            <h4>Monitoramento</h4>
+                            <p>Visualização de padrão de falhas por posto e consulta dos registros gerados pelos inspetores.</p>
+                        </div>
+                        <div class="question-card">
+                            <h4>Prevenção</h4>
+                            <p>Apoio à identificação rápida de problemas recorrentes na linha de montagem.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Faixa Final -->
+            <div class="bottom-banner">
+                <div>
+                    <span class="section-kicker">CONTROLE DE QUALIDADE STELLANTIS</span>
+                    <h2>Quality IQ • Padronização e Rastreabilidade</h2>
+                    <p>Integração direta entre os postos de inspeção na linha e a gestão administrativa.</p>
+                </div>
+                <div class="banner-mark">◆</div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer>
+        <div class="footer-brand">
+            <span class="brand-mark">◆</span>
+            <span>QUALITY <strong>IQ</strong></span>
+        </div>
+        <span>Sistema de Inspeção e Controle da Qualidade • Ambiente Demonstrativo</span>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
